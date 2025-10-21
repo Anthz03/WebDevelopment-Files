@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Document</title>
+
+</head>
+
+<body>
+    <ul>
+        <li class="dropdown-menu">
+            <a href="sample.html">Home</a>
+        </li>
+
+        <li class="dropdown-menu">
+            <a href="">Matrix</a>
+            <ul class="content">
+                <li><a href="matrix.html" class="active">Favorite Table</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown-menu">
+            <a href="#">Food Budget Tracker</a>
+        </li>
+    </ul>
+
+    <br>
+
+    <fieldset>
+        <legend>Food Budget Tracker</legend>
+        <form>
+            <div class="input">
+                <input type="text" id="fbt-name" placeholder="Enter Food">
+                <input type="number" id="fbt-price" placeholder="Enter amount">
+            </div>                
+            
+            <select name="mealtype" id="fbt-type">
+                <option value="">Select Meal Type</option>
+                <option value="Appetizer">Appetizer</option>
+                <option value="Main">Main</option>
+                <option value="Dessert">Dessert</option>
+                <option value="Drinks">Drinks</option>
+            </select>
+            <input type="button" value="Log Food" id="log-btn">
+
+        </form>
+    </fieldset>
+    
+    <table id="food-budget-tracker">
+        <thead>
+            <tr>
+                <th>Food</th>
+                <th>Price</th>
+                <th>Meal Type</th>
+            </tr>
+        </thead>
+    </table>
+
+    <script src="js/tracker.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week02 - Farenheit to Celsius - Kyle Magalona</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Farenheit to Celsius</h1>
+
+    <ul>
+        <li>
+            <a href="index.html">Home</a>
+        </li>
+        <li>
+            <a href="#" class="active">Farenheit to Celsius</a>
+        </li>
+        <li>
+            <a href="ctof.html">Celsius to Farenheit</a>
+        </li>
+        <li>
+            <a href="mtoy.html">Meter to Yard</a>
+        </li>
+        <li>
+            <a href="ytom.html">Yard to Meter</a>
+        </li>
+    </ul>
+
+    <script>
+        
+        /*
+        1. Prompt the user to input any value in Farenheit
+        2. Convert the user's input into Farenheit using the following formula:
+            2.1 Celsius = (Farenheit - 32) * 5/9
+        3. Display the users input in Celsius
+        */
+        let fValue = prompt("Please enter a value in Farenheit");
+
+        let cValue = (fValue - 32) * 5/9
+
+        alert(`${fValue} is ${cValue} in Celsius`);
+    </script>
+</body>
+
+</html>

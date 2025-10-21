@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+
+.active {
+  background-color:rgb(0, 128, 66);
+}
+
+/* This is the base style of my navbar */
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333333;
+  display: flex;
+}
+
+/* Main links */
+ul li {
+  position: relative; 
+}
+
+ul li a {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: rgb(10, 86, 49);
+}
+
+/* Dropdown menu hidden by default */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%; 
+  left: 0;
+  background-color: #333;
+  min-width: 180px;
+  flex-direction: column;
+  z-index: 1;
+}
+
+/* Dropdown links */
+.dropdown-content li a {
+  padding: 12px 16px;
+}
+
+/* Show dropdown on hover */
+ul li:hover > .dropdown-content {
+  display: flex;
+}
+
+/* Active link */
+.active {
+  background-color: rgb(0, 128, 66);
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cravings Matrix</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <ul>
+        <li><a href="cravings.html">Cravings</a></li>
+        <li><a href="#" class="active">Menu Maker</a></li>
+    </ul>
+
+    <fieldset>
+        <legend>Menu Maker</legend>
+        <form>
+            <div class="input">
+                <input type="text" id="mm-name" placeholder="Enter Food">
+                <input type="number" id="mm-price" placeholder="Enter Price">
+            </div>                
+            
+            <select name="mealtype" id="mm-category">
+                <option value="">Select Meal Type</option>
+                <option value="Appetizer">Appetizer</option>
+                <option value="Main">Main</option>
+                <option value="Dessert">Dessert</option>
+                <option value="Drinks">Drinks</option>
+            </select>
+            <input type="button" value="Add Menu Item" id="log-btn">
+
+        </form>
+    </fieldset>
+    
+    <table id="menu-maker-tracker">
+        <thead>
+            <tr>
+                <th>Food</th>
+                <th>Price</th>
+                <th>Category</th>
+            </tr>
+        </thead>
+    </table>
+
+    <script src="js/menu-maker.js"></script>
+</body>
+
+</html>

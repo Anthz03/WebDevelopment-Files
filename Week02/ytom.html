@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week02 - Yard to Meter - Kyle Magalona</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <h1>Yard to Meter</h1>
+
+    <ul>
+        <li>
+            <a href="index.html">Home</a>
+        </li>
+        <li>
+            <a href="ftoc.html">Farenheit to Celsius</a>
+        </li>
+        <li>
+            <a href="ctof.html">Celsius to Farenheit</a>
+        </li>
+        <li>
+            <a href="mtoy.html">Meter to Yard</a>
+        </li>
+        <li>
+            <a href="#" class="active">Yard to Meter</a>
+        </li>
+    </ul>
+
+    <script>
+        /*
+        1. Prompt the user to input any value in Yards
+        2. Convert the user's input into Meters using the following formula:
+            2.1 Meters = yards * 0.9144
+        3. Display the users input in Meters
+        */
+        let yValue = prompt("Please enter a value in Yards");
+
+        let mValue = (yValue * 0.9144)
+        
+        alert(`${yValue} is ${mValue} in Meters`);
+    </script>
+</body>
+
+</html>
